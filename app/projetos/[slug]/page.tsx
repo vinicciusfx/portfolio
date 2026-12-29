@@ -71,15 +71,24 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                   ))}
                 </div>
               </div>
-              {project.externalLink ? (
-                <a
-                  href={project.externalLink.href}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="inline-flex items-center justify-center rounded-full bg-accent px-6 py-3.5 text-center font-semibold text-white transition hover:-translate-y-0.5"
-                >
-                  {project.externalLink.label}
-                </a>
+              {project.externalLinks?.length ? (
+                <div className="flex flex-col gap-3 lg:shrink-0">
+                  {project.externalLinks.map((link, index) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className={`inline-flex items-center justify-center rounded-full border px-6 py-3.5 text-center font-semibold transition hover:-translate-y-0.5 ${
+                        index === 0
+                          ? "border-accent bg-accent text-white dark:text-[#07111f]"
+                          : "border-line text-ink hover:border-accent"
+                      }`}
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
               ) : null}
             </div>
           </div>

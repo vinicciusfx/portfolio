@@ -1,4 +1,4 @@
-export type SocialIconName = "linkedin" | "instagram" | "youtube" | "x";
+export type SocialIconName = "linkedin" | "artstation" | "instagram" | "youtube" | "x";
 
 export type SocialLink = {
   label: string;
@@ -21,6 +21,10 @@ export type ProjectMedia = {
   label: string;
   src?: string;
   alt?: string;
+  asset?: {
+    description: string;
+    storeUrl: string;
+  };
 };
 
 export type ProjectCardImage = {
@@ -41,7 +45,7 @@ export type Project = {
   category: ProjectCategory;
   shortDescription: string;
   description: string;
-  externalLink?: ProjectLink;
+  externalLinks?: ProjectLink[];
   tools: string[];
   palette: [string, string];
   cardImage?: ProjectCardImage;

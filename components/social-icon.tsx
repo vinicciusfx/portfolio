@@ -16,6 +16,12 @@ export function SocialIcon({ icon, className }: SocialIconProps) {
           />
         </svg>
       );
+    case "artstation":
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+          <path d="M1.4 16.5h14.5l2.65 4.6H5.4a2.2 2.2 0 0 1-1.9-1.1L1.4 16.5Zm1-1.75 6.2-10.7 6.25 10.7H2.4ZM10 2.9h4.35a2.2 2.2 0 0 1 1.9 1.1l6 10.4a2.2 2.2 0 0 1 0 2.2l-2.2 3.8L10 2.9Z" />
+        </svg>
+      );
     case "instagram":
       return (
         <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">

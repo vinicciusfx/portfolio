@@ -59,25 +59,39 @@ export function ProjectGallery({ items, title, palette }: ProjectGalleryProps) {
   }, [activeIndex]);
 
   const activeItem = activeIndex === null ? null : items[activeIndex];
+  const hasAssets = items.some((item) => item.asset);
 
   return (
     <>
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className={hasAssets ? "grid gap-6 sm:grid-cols-2 lg:grid-cols-3" : "grid gap-4 sm:grid-cols-2 xl:grid-cols-4"}>
         {items.map((item, index) => (
-          <button
-            key={item.id}
-            type="button"
-            onClick={() => setActiveIndex(index)}
-            className="group relative aspect-[4/3] overflow-hidden rounded-[1.6rem] text-left transition hover:-translate-y-0.5"
-          >
-            <GalleryMedia
-              item={item}
-              title={title}
-              palette={palette}
-              className="h-full"
-              fit="cover"
-            />
-          </button>
+          <figure key={item.id} className={item.asset ? "surface-card overflow-hidden" : ""}>
+            <button
+              type="button"
+              aria-label={`Ampliar imagem de ${item.label}`}
+              onClick={() => setActiveIndex(index)}
+              className={`relative block w-full cursor-zoom-in overflow-hidden text-left transition ${
+                item.asset ? "aspect-video hover:brightness-110" : "aspect-[4/3] rounded-[1.6rem] hover:-translate-y-0.5"
+              }`}
+            >
+              <GalleryMedia item={item} title={title} palette={palette} fit="cover" />
+            </button>
+            {item.asset ? (
+              <figcaption className="p-6">
+                <a
+                  href={item.asset.storeUrl}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label={`${item.label} na Asset Store`}
+                  className="group flex items-center justify-between gap-3 text-xl font-semibold text-ink transition hover:text-accent"
+                >
+                  {item.label}
+                  <span aria-hidden="true" className="text-accent transition group-hover:translate-x-0.5">↗</span>
+                </a>
+                <p className="mt-2 leading-7 text-muted">{item.asset.description}</p>
+              </figcaption>
+            ) : null}
+          </figure>
         ))}
       </div>
 

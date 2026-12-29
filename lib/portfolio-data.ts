@@ -9,6 +9,7 @@ const buildGallery = (slug: string) =>
 export const profileLinks = {
   github: "https://github.com/VinicciusFX",
   linkedin: "https://www.linkedin.com/in/vinicciusfx/",
+  artstation: "https://www.artstation.com/vinicciusfx",
   instagram: "https://www.instagram.com/viniccius.mm/",
   youtube: "https://www.youtube.com/@vinicciusFX",
   x: "https://x.com/vinicciusFX",
@@ -21,6 +22,12 @@ export const socialLinks: SocialLink[] = [
     platform: "LinkedIn",
     href: profileLinks.linkedin,
     icon: "linkedin",
+  },
+  {
+    label: "ArtStation",
+    platform: "ArtStation",
+    href: profileLinks.artstation,
+    icon: "artstation",
   },
   {
     label: "Instagram",
@@ -160,11 +167,13 @@ export const projects: Project[] = [
       "Jogo de brincadeira livre e criativa para introduzir crianças à matemática com motivação extrínseca e interação sistêmica.",
     description:
       "Gota Buddies: Numbers é um jogo de brincadeira livre e criativa, desenvolvido para explorar a motivação extrínseca das crianças e introduzi-las à matemática.",
-    externalLink: {
-      label: "Confira no YouTube",
-      href: "https://www.youtube.com/watch?v=Df90YW3nDMM&t=6s",
-      platform: "YouTube",
-    },
+    externalLinks: [
+      {
+        label: "Confira no YouTube",
+        href: "https://www.youtube.com/watch?v=Df90YW3nDMM&t=6s",
+        platform: "YouTube",
+      },
+    ],
     tools: ["Unity", "Firebase", "LiveOps", "UI", "VFX"],
     palette: ["#1f74ff", "#7bdcff"],
     cardImage: {
@@ -222,11 +231,13 @@ export const projects: Project[] = [
       "Plataforma 2D com física aplicada, desenho de linhas e progressão por mais de 90 níveis únicos.",
     description:
       "Mitibiku é um jogo de plataforma 2D com mecânicas baseadas em física. O jogador precisa juntar duas bolinhas, movimentando-as através do cenário desenhando linhas com física aplicada. São mais de 90 níveis únicos que vão sendo desbloqueados conforme o progresso do jogador.",
-    externalLink: {
-      label: "Confira no YouTube",
-      href: "https://www.youtube.com/watch?v=k58pL1-Jy3o",
-      platform: "YouTube",
-    },
+    externalLinks: [
+      {
+        label: "Confira no YouTube",
+        href: "https://www.youtube.com/watch?v=k58pL1-Jy3o",
+        platform: "YouTube",
+      },
+    ],
     tools: ["Unity", "Física 2D", "UI", "Shaders", "VFX"],
     palette: ["#7b4dff", "#ff8ab2"],
     cardImage: {
@@ -281,11 +292,13 @@ export const projects: Project[] = [
       "Jogo educativo com minigames, mundo interativo e progressão de dificuldade ligada à grade curricular de matemática.",
     description:
       "Meu Joguinho é um jogo educativo com a proposta de ensinar aos jogadores as primeiras noções de matemática através dos diversos minigames dentro de um mundo interativo.",
-    externalLink: {
-      label: "Confira no YouTube",
-      href: "https://www.youtube.com/watch?v=dcUm3bholug",
-      platform: "YouTube",
-    },
+    externalLinks: [
+      {
+        label: "Confira no YouTube",
+        href: "https://www.youtube.com/watch?v=dcUm3bholug",
+        platform: "YouTube",
+      },
+    ],
     tools: ["Unity", "UI", "Minigames", "Gameplay", "Level Design"],
     palette: ["#ff9966", "#ffc95c"],
     cardImage: {
@@ -339,11 +352,13 @@ export const projects: Project[] = [
     shortDescription: "Plataforma educacional multiplayer 3D desenvolvida para escolas.",
     description:
       "A Sensorama Play é uma plataforma educacional multiplayer desenvolvida para escolas. As crianças reforçam o conteúdo aprendido em sala em um universo 3D online com jogos interativos e desafios personalizados.",
-    externalLink: {
-      label: "Confira no YouTube",
-      href: "https://www.youtube.com/watch?v=wbjcA3hX8-g",
-      platform: "YouTube",
-    },
+    externalLinks: [
+      {
+        label: "Confira no YouTube",
+        href: "https://www.youtube.com/watch?v=wbjcA3hX8-g",
+        platform: "YouTube",
+      },
+    ],
     tools: ["Unity", "Física 3D"],
     palette: ["#66b14a", "#58a7d7"],
     cardImage: {
@@ -386,11 +401,13 @@ export const projects: Project[] = [
       "Projeto sci-fi 3D com stealth, sobrevivência e IA de inimigos, apresentado na BGS 2018.",
     description:
       "Este foi o primeiro projeto em que trabalhei. Esse projeto foi apresentado na BGS de 2018, com 4 fases diferentes, uma para cada dia de exposição. Em cada fase os jogadores deveriam chegar até o final sem ser detectados pelos inimigos e sem esgotar seu suprimento limitado de oxigênio.",
-    externalLink: {
-      label: "Confira no YouTube",
-      href: "https://www.youtube.com/watch?v=NfAUkH3jDGg",
-      platform: "YouTube",
-    },
+    externalLinks: [
+      {
+        label: "Confira no YouTube",
+        href: "https://www.youtube.com/watch?v=NfAUkH3jDGg",
+        platform: "YouTube",
+      },
+    ],
     tools: ["Unity", "Stealth", "IA", "Survival", "3D"],
     palette: ["#1d314f", "#42c1d6"],
     cardImage: {
@@ -442,11 +459,13 @@ export const projects: Project[] = [
       "Projeto pessoal para consolidar Unity Services, economia, Remote Config, loja online e eventos operados por backend.",
     description:
       "LiveOps Samples é um projeto pessoal feito com o objetivo de aplicar os recursos de Live Operations na prática dentro da Unity. Nele procurei aprender e aplicar todos os recursos disponíveis do Unity Services em um único projeto. É um projeto essencialmente técnico, focado na programação dos sistemas, porém fiz o máximo que pude para adicionar recursos visuais para facilitar a visualização das mecânicas.",
-    externalLink: {
-      label: "Confira no GitHub",
-      href: "https://github.com/VinicciusFX/LiveOps-Samples",
-      platform: "GitHub",
-    },
+    externalLinks: [
+      {
+        label: "Confira no GitHub",
+        href: "https://github.com/VinicciusFX/LiveOps-Samples",
+        platform: "GitHub",
+      },
+    ],
     tools: ["Unity", "Unity Game Services", "Cloud Save", "Economy", "Remote Config"],
     palette: ["#1d4ed8", "#49d9bb"],
     cardImage: {
@@ -493,6 +512,95 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "fullscreen-vfx",
+    title: "Fullscreen VFX",
+    category: "VFX",
+    shortDescription:
+      "Seis pacotes de efeitos de tela cheia para Unity URP, com transições de cena, escudos de energia, filtros de câmera e efeitos de dano.",
+    description:
+      "Criei a coleção Fullscreen VFX para aplicar efeitos à imagem da câmera na Unity. Os seis pacotes incluem shaders editáveis e materiais prontos para usar, de uma transição em mosaico a uma camada de gelo nas bordas da tela.",
+    externalLinks: [
+      {
+        label: "Confira na Asset Store",
+        href: "https://assetstore.unity.com/publishers/90643",
+        platform: "Unity Asset Store",
+      },
+    ],
+    tools: ["Unity", "URP", "Shader Graph", "VFX"],
+    palette: ["#eb4899", "#439afa"],
+    cardImage: {
+      src: "/projects/fullscreen-vfx/gallery/screen-transitions.jpg",
+      alt: "Transição em losangos cor-de-rosa revelando uma vila com cachoeira",
+    },
+    media: [
+      {
+        id: "screen-transitions",
+        label: "Screen Transitions",
+        src: "/projects/fullscreen-vfx/gallery/screen-transitions.jpg",
+        alt: "Losangos cor-de-rosa cobrem parte da vila durante a troca de cena",
+        asset: {
+          description: "14 transições de cena com padrões como mosaico, íris, ondas e retículas.",
+          storeUrl: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-vfx-screen-transitions-effects-437240",
+        },
+      },
+      {
+        id: "energy-shield",
+        label: "Energy Shield",
+        src: "/projects/fullscreen-vfx/gallery/energy-shield.jpg",
+        alt: "Escudo de energia roxo nas bordas de uma câmara futurista",
+        asset: {
+          description: "Quatro tipos de escudo com 20 variações de material, incluindo padrões circulares e hexagonais.",
+          storeUrl: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-vfx-energy-shield-effects-437026",
+        },
+      },
+      {
+        id: "stylized-artistic",
+        label: "Stylized & Artistic",
+        src: "/projects/fullscreen-vfx/gallery/stylized-artistic.jpg",
+        alt: "Vila em traços brancos sobre fundo azul, como em um desenho técnico",
+        asset: {
+          description: "17 shaders que transformam a cena em desenho a lápis, planta técnica, recorte de papel ou holograma.",
+          storeUrl: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-vfx-stylized-artistic-effects-442462",
+        },
+      },
+      {
+        id: "retro-display",
+        label: "Retro & Display",
+        src: "/projects/fullscreen-vfx/gallery/retro-display.jpg",
+        alt: "Vila com interferência horizontal e separação de cores de uma fita VHS",
+        asset: {
+          description: "Simulações de telas CRT, LCD e LED, com filtros de fita VHS e estática de TV.",
+          storeUrl: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/fullscreen-vfx-retro-display-effects-384522",
+        },
+      },
+      {
+        id: "damage-status",
+        label: "Damage & Status",
+        src: "/projects/fullscreen-vfx/gallery/damage-status.jpg",
+        alt: "Chamas nas bordas da tela indicam dano por fogo em uma masmorra",
+        asset: {
+          description: "14 efeitos de dano e mudanças de estado, com sangue, fogo, gelo e vapor tóxico.",
+          storeUrl: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-vfx-damage-status-effects-440072",
+        },
+      },
+      {
+        id: "camera-optics",
+        label: "Camera Optics",
+        src: "/projects/fullscreen-vfx/gallery/camera-optics.jpg",
+        alt: "Desfoque radial ao redor das casas no centro da vila",
+        asset: {
+          description: "Filtros de câmera para ajustar cor e nitidez ou aplicar desfoque radial, distorção e glitch.",
+          storeUrl: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-vfx-camera-optics-effects-418242",
+        },
+      },
+    ],
+    features: [],
+    responsibilities: [
+      "Desenvolvi os efeitos no Shader Graph e configurei os materiais para o Full Screen Pass da URP. Cada efeito expõe seus próprios controles. Nas transições, por exemplo, o jogo controla o progresso do shader para cobrir a tela, trocar a cena e revelar o novo cenário.",
+      "Também criei cenas interativas para testar os materiais em tempo real. Na vila, é possível comparar os filtros com a câmera em movimento e alternar entre dia e noite. Na câmara de testes, dá para ajustar os escudos sob diferentes condições de iluminação.",
+    ],
+  },
+  {
     slug: "toon-shaders-bundle",
     title: "Toon Shaders Bundle",
     category: "VFX",
@@ -500,11 +608,18 @@ export const projects: Project[] = [
       "Pacote com mais de 30 shaders para Unity, focado em efeitos impactantes, personalização e apresentação comercial do bundle.",
     description:
       "O Toon Shaders Bundle é um pacote de shaders projetado para adicionar efeitos visuais impactantes e altamente personalizáveis a jogos criados na Unity. O pacote inclui uma ampla variedade de efeitos inspirados em fantasia, ficção científica, RPG e estilos de jogos arcade, permitindo transformar instantaneamente a aparência de personagens, inimigos ou NPCs.",
-    externalLink: {
-      label: "Confira no itch.io",
-      href: "https://vinicciusfx.itch.io/",
-      platform: "itch.io",
-    },
+    externalLinks: [
+      {
+        label: "Confira na Asset Store",
+        href: "https://assetstore.unity.com/packages/vfx/shaders/toon-shaders-bundle-368078",
+        platform: "Unity Asset Store",
+      },
+      {
+        label: "Confira no itch.io",
+        href: "https://vinicciusfx.itch.io/",
+        platform: "itch.io",
+      },
+    ],
     tools: ["Shader Graph", "HLSL", "Unity", "VFX", "WebGL"],
     palette: ["#ff7f50", "#9c5cff"],
     cardImage: {
@@ -557,11 +672,13 @@ export const projects: Project[] = [
       "Sistema modular de habilidades com Scriptable Objects, integração com UI, input, animação e máquina de estados.",
     description:
       "Esse sistema foi criado para adicionar habilidades ao personagem de forma rápida e personalizável usando Scriptable Objects. O sistema foi feito para resolver um problema recorrente na integração entre efeitos visuais e gameplay dentro da Unity.",
-    externalLink: {
-      label: "Confira no GitHub",
-      href: "https://github.com/VinicciusFX/Ability-System",
-      platform: "GitHub",
-    },
+    externalLinks: [
+      {
+        label: "Confira no GitHub",
+        href: "https://github.com/VinicciusFX/Ability-System",
+        platform: "GitHub",
+      },
+    ],
     tools: ["Unity", "Scriptable Objects", "UI", "Input System", "Gameplay"],
     palette: ["#0f766e", "#60a5fa"],
     cardImage: {

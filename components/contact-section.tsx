@@ -9,7 +9,7 @@ type ContactSectionProps = {
 };
 
 export function ContactSection({ eyebrow, title, description, id }: ContactSectionProps) {
-  const visibleLinks = socialLinks.filter((item) => item.label === "LinkedIn");
+  const visibleLinks = socialLinks.filter((item) => item.icon === "linkedin" || item.icon === "artstation");
 
   return (
     <section id={id} className="section-anchor shell py-12 sm:py-16 lg:py-20">
@@ -19,7 +19,7 @@ export function ContactSection({ eyebrow, title, description, id }: ContactSecti
           <h2 className="mt-5 text-balance text-4xl sm:text-5xl">{title}</h2>
           <p className="mt-5 text-lg leading-8 text-muted">{description}</p>
         </div>
-        <div className="mt-10 grid gap-4 sm:max-w-sm">
+        <div className="mt-10 grid max-w-3xl gap-4 sm:grid-cols-2">
           {visibleLinks.map((item) => (
             <a
               key={item.label}
@@ -32,14 +32,9 @@ export function ContactSection({ eyebrow, title, description, id }: ContactSecti
                 <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-accentSoft text-accent">
                   <SocialIcon icon={item.icon} className="h-5 w-5" />
                 </div>
-                <span className="text-lg text-accent transition group-hover:translate-x-0.5">↗</span>
+                <span aria-hidden="true" className="text-lg text-accent transition group-hover:translate-x-0.5">↗</span>
               </div>
-              <div className="mt-5">
-                <div className="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
-                  {item.label}
-                </div>
-                <div className="mt-2 text-xl font-semibold text-ink">{item.platform}</div>
-              </div>
+              <div className="mt-5 text-xl font-semibold text-ink">{item.platform}</div>
             </a>
           ))}
         </div>
